@@ -43,7 +43,7 @@
     "level": "10.0.0",
     "lodash": "4.18.1",
     "npm-run-all2": "9.1.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "rimraf": "6.1.4",
     "ts-jest": "29.4.15",
     "tsx": "4.23.15",
